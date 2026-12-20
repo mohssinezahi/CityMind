@@ -1,0 +1,17 @@
+.venv/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/*.sqlite*
+*.log
+.pytest-local/
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.db
+*.rar
+*.zip
+docs/screenshots/
+reports/publication-tests.xml

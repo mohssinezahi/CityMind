@@ -1,0 +1,18 @@
+{
+  "seed": 354,
+  "train": 360,
+  "validation": 60,
+  "test": 60,
+  "final_train": 420,
+  "K": 8,
+  "metric": "pearson",
+  "alpha": 0.75,
+  "ranking_k": 5,
+  "factors": 8,
+  "epochs": 60,
+  "group_members": [
+    "u01",
+    "u02",
+    "u03"
+  ]
+}

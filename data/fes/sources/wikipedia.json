@@ -1,0 +1,1016 @@
+{
+  "continue": {
+    "excontinue": 20,
+    "continue": "||coordinates|pageimages|info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Funduq al-Najjariyyin",
+        "to": "Funduq al-Najjarin"
+      },
+      {
+        "from": "Dar al-Makhzen (Fez)",
+        "to": "Royal Palace of Fez"
+      }
+    ],
+    "pages": {
+      "-1": {
+        "ns": 0,
+        "title": "Al-Fassiyine Synagogue",
+        "missing": "",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://en.wikipedia.org/wiki/Al-Fassiyine_Synagogue",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Al-Fassiyine_Synagogue&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Al-Fassiyine_Synagogue"
+      },
+      "-2": {
+        "ns": 0,
+        "title": "Cafe Clock",
+        "missing": "",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://en.wikipedia.org/wiki/Cafe_Clock",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Cafe_Clock&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Cafe_Clock"
+      },
+      "20359220": {
+        "pageid": 20359220,
+        "ns": 0,
+        "title": "Al-Attarine Madrasa",
+        "coordinates": [
+          {
+            "lat": 34.06508333,
+            "lon": -4.97369444,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Al-Attarine_Madrasa_DSCF3633_%28R_Prazeres%29.jpg/960px-Al-Attarine_Madrasa_DSCF3633_%28R_Prazeres%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 1326
+        },
+        "pageimage": "Al-Attarine_Madrasa_DSCF3633_(R_Prazeres).jpg",
+        "extract": "The Al-Attarine Madrasa or Medersa al-Attarine (Arabic: مدرسة العطارين, romanized: madrasat al-ʿaṭṭārīn, lit. 'school of the perfumers') is a madrasa in Fez, Morocco, near the Al-Qarawiyyin Mosque. It was built by the Marinid sultan Uthman II Abu Said (r. 1310–1331) between 1323 and 1325. The madrasa takes its name from the Souk al-Attarine, the spice and perfume market. It is considered one of the highest achievements of Marinid architecture due to its rich and harmonious decoration and its efficient use of limited space. Arranged around an ornate internal courtyard, the madrasa includes a small prayer hall, an ablutions facility, and sleeping quarters.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T05:37:49Z",
+        "lastrevid": 1387468018,
+        "length": 19924,
+        "fullurl": "https://en.wikipedia.org/wiki/Al-Attarine_Madrasa",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Al-Attarine_Madrasa&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Al-Attarine_Madrasa"
+      },
+      "46652625": {
+        "pageid": 46652625,
+        "ns": 0,
+        "title": "Bab Bou Jeloud",
+        "coordinates": [
+          {
+            "lat": 34.06166667,
+            "lon": -4.98388889,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Bab_Bou_Jeloud_%28Fes%2C_Marocco%29.jpg/960px-Bab_Bou_Jeloud_%28Fes%2C_Marocco%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 1035
+        },
+        "pageimage": "Bab_Bou_Jeloud_(Fes,_Marocco).jpg",
+        "extract": "Bab Bou Jeloud (also spelled Bab Boujeloud or Bab Boujloud) is an ornate city gate in Fes el Bali, the old city of Fez, Morocco. The current gate was built by the French colonial administration in 1913 to serve as the grand entrance to the old city.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T05:37:53Z",
+        "lastrevid": 1364677690,
+        "length": 6869,
+        "fullurl": "https://en.wikipedia.org/wiki/Bab_Bou_Jeloud",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Bab_Bou_Jeloud&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Bab_Bou_Jeloud"
+      },
+      "63542985": {
+        "pageid": 63542985,
+        "ns": 0,
+        "title": "Bab Dekkakin",
+        "coordinates": [
+          {
+            "lat": 34.05866667,
+            "lon": -4.99136111,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Fes_-_Palau_Reial_-_Bab_El_Seba_des_N.JPG/960px-Fes_-_Palau_Reial_-_Bab_El_Seba_des_N.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 638
+        },
+        "pageimage": "Fes_-_Palau_Reial_-_Bab_El_Seba_des_N.JPG",
+        "extract": "Bab Dekkakin or Bab Dekakene (Arabic: باب الدكاكين, romanized: bab ad-dekakin, lit. 'gate of the benches') is a fortified and ceremonial gate in Fes, Morocco. The gate is situated between the Old Mechouar and the New Mechouar on the northern edge of Fes el-Jdid.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T05:37:56Z",
+        "lastrevid": 1364677695,
+        "length": 12358,
+        "fullurl": "https://en.wikipedia.org/wiki/Bab_Dekkakin",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Bab_Dekkakin&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Bab_Dekkakin"
+      },
+      "62772063": {
+        "pageid": 62772063,
+        "ns": 0,
+        "title": "Bab Ftouh",
+        "coordinates": [
+          {
+            "lat": 34.05983333,
+            "lon": -4.96530556,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Bab_Ftouh.jpg/960px-Bab_Ftouh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 626
+        },
+        "pageimage": "Bab_Ftouh.jpg",
+        "extract": "Bab Ftouh (also spelled Bab Fetouh) is the main southeastern gate of Fes el-Bali, the old walled city of Fes, Morocco.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T05:37:56Z",
+        "lastrevid": 1364677724,
+        "length": 8076,
+        "fullurl": "https://en.wikipedia.org/wiki/Bab_Ftouh",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Bab_Ftouh&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Bab_Ftouh"
+      },
+      "62777829": {
+        "pageid": 62777829,
+        "ns": 0,
+        "title": "Bab Guissa",
+        "coordinates": [
+          {
+            "lat": 34.06884167,
+            "lon": -4.97573333,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Fes_-_Gate.jpg/960px-Fes_-_Gate.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 720
+        },
+        "pageimage": "Fes_-_Gate.jpg",
+        "extract": "Bab Guissa or Bab Gisa (Arabic: باب الكيسة or باب عجيسة) is the main northwestern gate of Fes el Bali, the old walled city of Fes, Morocco.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T21:01:46Z",
+        "lastrevid": 1364677726,
+        "length": 5550,
+        "fullurl": "https://en.wikipedia.org/wiki/Bab_Guissa",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Bab_Guissa&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Bab_Guissa"
+      },
+      "62746745": {
+        "pageid": 62746745,
+        "ns": 0,
+        "title": "Bab Mahrouk",
+        "coordinates": [
+          {
+            "lat": 34.0625,
+            "lon": -4.98605556,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Bab_mahrouk.jpg/960px-Bab_mahrouk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 735
+        },
+        "pageimage": "Bab_mahrouk.jpg",
+        "extract": "Bab Mahrouk, also spelled Bab Mahruq, (Arabic: باب المحروق ) is historically the main western city gate of Fes el Bali, the old walled city of Fes, Morocco. The gate dates from 1204 and is located on the northwestern corner of Place Bou Jeloud, near the edge of Kasbah an-Nouar. It was historically the approximate starting point of the old city's main street, Tala'a Kebira.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T05:37:56Z",
+        "lastrevid": 1364677731,
+        "length": 5780,
+        "fullurl": "https://en.wikipedia.org/wiki/Bab_Mahrouk",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Bab_Mahrouk&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Bab_Mahrouk"
+      },
+      "63395657": {
+        "pageid": 63395657,
+        "ns": 0,
+        "title": "Bab Semmarine",
+        "coordinates": [
+          {
+            "lat": 34.05420833,
+            "lon": -4.99005556,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://upload.wikimedia.org/wikipedia/commons/5/52/Bab_Semmarine_Fez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "width": 960,
+          "height": 1280
+        },
+        "pageimage": "Bab_Semmarine_Fez.jpg",
+        "extract": "Bab Semmarine (Arabic: باب السمارين, lit. 'Gate of the Farriers') is the monumental southern gate of Fes el-Jdid, a part of the old city of Fez, Morocco.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T05:37:56Z",
+        "lastrevid": 1367620245,
+        "length": 5703,
+        "fullurl": "https://en.wikipedia.org/wiki/Bab_Semmarine",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Bab_Semmarine&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Bab_Semmarine"
+      },
+      "56295999": {
+        "pageid": 56295999,
+        "ns": 0,
+        "title": "Bab al-Amer",
+        "coordinates": [
+          {
+            "lat": 34.05144444,
+            "lon": -4.99413889,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Bab_al-amer.jpg/960px-Bab_al-amer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 742
+        },
+        "pageimage": "Bab_al-amer.jpg",
+        "extract": "Bab al-Amer (Arabic: باب الأمر, lit. 'gate of order') is one of the historic city gates of Fez, Morocco. It was the southwestern entrance to Fes el-Jdid, the royal city founded in 1276 by the Marinids west of Fes el Bali.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T05:37:55Z",
+        "lastrevid": 1364677668,
+        "length": 5117,
+        "fullurl": "https://en.wikipedia.org/wiki/Bab_al-Amer",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Bab_al-Amer&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Bab_al-Amer"
+      },
+      "56287379": {
+        "pageid": 56287379,
+        "ns": 0,
+        "title": "Borj Nord",
+        "coordinates": [
+          {
+            "lat": 34.06713889,
+            "lon": -4.98488889,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Kasbah_Cherarda%28js%29.jpg/960px-Kasbah_Cherarda%28js%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 629
+        },
+        "pageimage": "Kasbah_Cherarda(js).jpg",
+        "extract": "Borj Nord or Burj al-Shamal (Arabic: برج الشمال), Al-Burj ash-Shamali (Arabic: البرج الشمالي) is a fort in the city of Fez, Morocco. It was first established in 1582 by the Saadi dynasty, modeled after the Portuguese forts in the 16th century. It is among the largest defense structures around the city of Fez and one of the few to incorporate European-style changes in military architecture in the gunpowder age. Today, the fort is open to the public as the Museum of Arms.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T16:29:09Z",
+        "lastrevid": 1365231969,
+        "length": 6703,
+        "fullurl": "https://en.wikipedia.org/wiki/Borj_Nord",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Borj_Nord&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Borj_Nord"
+      },
+      "63360573": {
+        "pageid": 63360573,
+        "ns": 0,
+        "title": "Borj Sud",
+        "coordinates": [
+          {
+            "lat": 34.05397222,
+            "lon": -4.97025,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Borj_sud2.jpg/960px-Borj_sud2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 665
+        },
+        "pageimage": "Borj_sud2.jpg",
+        "extract": "Borj Sud (Arabic: برج الجنوب, romanized: Burj al-Janub, lit. 'South Tower/Fort') is a fort in the city of Fez, Morocco. It was first established around 1582 by the Saadian dynasty, likely modeled after Portuguese forts of the time. It is located on the hills overlooking the old city (Fes el-Bali) from the south, across the valley from its sister fort, Borj Nord, on the hills to the north of the city. Today it is also known as a prime lookout point over the old city.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T05:37:56Z",
+        "lastrevid": 1364678066,
+        "length": 4018,
+        "fullurl": "https://en.wikipedia.org/wiki/Borj_Sud",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Borj_Sud&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Borj_Sud"
+      },
+      "17593570": {
+        "pageid": 17593570,
+        "ns": 0,
+        "title": "Bou Inania Madrasa",
+        "coordinates": [
+          {
+            "lat": 34.06194444,
+            "lon": -4.98277778,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Courtyard_Minaret_Bou_Inania_Fes_Nov25_A7CR_09138-42_HDR3.jpg/960px-Courtyard_Minaret_Bou_Inania_Fes_Nov25_A7CR_09138-42_HDR3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 1636
+        },
+        "pageimage": "Courtyard_Minaret_Bou_Inania_Fes_Nov25_A7CR_09138-42_HDR3.jpg",
+        "extract": "The Bou Inania Madrasa or Bu 'Inaniya Madrasa (Arabic: المدرسة البوعنانية, romanized: al-madrasa ʾabū ʿinānīya) is a madrasa in Fez, Morocco, built in 1350–55 by the Marinid sultan Abu Inan Faris. It is the only madrasa in Morocco which also functioned as a congregational mosque. It is widely acknowledged as a high point of Marinid architecture and of historic Moroccan architecture generally. \nThe main building, located on the south side of Tala'a Kebira street, consists of a courtyard surrounded by galleries with student quarters built on the second floor above. The courtyard is also flanked by two classroom chambers and precedes a wide prayer hall. Thanks to its hybrid mosque status, it is also one of the only Moroccan madrasas with a prominent minaret. Much of the building is covered with high-quality decoration in carved stucco, zellij (mosaic tilework), and carved wood. Across the street, on the north side of Tala'a Kebira, is an ablutions facility (dar al-wuḍūʾ) as well as the Dar al-Magana, a structure whose street façade is occupied by an elaborate water clock.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T05:37:49Z",
+        "lastrevid": 1385637023,
+        "length": 33914,
+        "fullurl": "https://en.wikipedia.org/wiki/Bou_Inania_Madrasa",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Bou_Inania_Madrasa&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Bou_Inania_Madrasa"
+      },
+      "62366990": {
+        "pageid": 62366990,
+        "ns": 0,
+        "title": "Cherratine Madrasa",
+        "coordinates": [
+          {
+            "lat": 34.06402778,
+            "lon": -4.97388889,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/%D9%81%D9%86%D8%AF%D9%82_%D8%A7%D9%84%D8%A8%D8%B1%D9%83%D8%A9.jpg/960px-%D9%81%D9%86%D8%AF%D9%82_%D8%A7%D9%84%D8%A8%D8%B1%D9%83%D8%A9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 1280
+        },
+        "pageimage": "فندق_البركة.jpg",
+        "extract": "Cherratine Madrasa (Arabic: مدرسة الشراطين, romanized: Madrasat esh-Sherātīn, lit. 'school of the rope makers') is a madrasa in Fez, Morocco. It is also known as the Er-Rachidia Madrasa or Ras al-Cherratine Madrasa. It was built in 1670 by the Alawi sultan Moulay al-Rashid.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T05:37:56Z",
+        "lastrevid": 1344703665,
+        "length": 8985,
+        "fullurl": "https://en.wikipedia.org/wiki/Cherratine_Madrasa",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Cherratine_Madrasa&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Cherratine_Madrasa"
+      },
+      "56372782": {
+        "pageid": 56372782,
+        "ns": 0,
+        "title": "Chouara Tannery",
+        "coordinates": [
+          {
+            "lat": 34.06608889,
+            "lon": -4.97097778,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Chouara_Tannery_-_154_-_Marokko_Handybilder_2018_-_Fes_%2827347707917%29.jpg/960px-Chouara_Tannery_-_154_-_Marokko_Handybilder_2018_-_Fes_%2827347707917%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 533
+        },
+        "pageimage": "Chouara_Tannery_-_154_-_Marokko_Handybilder_2018_-_Fes_(27347707917).jpg",
+        "extract": "Chouara Tannery (sometimes spelled Chouwara) is one of the three tanneries in the city of Fez, Morocco. It is the largest tannery in the city and one of the oldest. It is located in Fes el Bali, the oldest medina quarter of the city, near the Saffarin Madrasa along the Oued Fes (also known as the Oued Bou Khrareb). Since the inception of the city, the tanning industry has been continually operating in the same fashion as it did in the early centuries. Today, the tanning industry in the city is considered one of the main tourist attractions. The tanneries are packed with round stone vessels filled with dye or white liquids for softening the hides. The leather goods produced in the tanneries are exported around the world.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T22:57:32Z",
+        "lastrevid": 1388588000,
+        "length": 11434,
+        "fullurl": "https://en.wikipedia.org/wiki/Chouara_Tannery",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Chouara_Tannery&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Chouara_Tannery"
+      },
+      "64186723": {
+        "pageid": 64186723,
+        "ns": 0,
+        "title": "Dar Adiyel",
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/MoroccoFesMedrassa_BenYoussef.jpg/960px-MoroccoFesMedrassa_BenYoussef.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 720
+        },
+        "pageimage": "MoroccoFesMedrassa_BenYoussef.jpg",
+        "extract": "Dar Adiyel or Dar 'Adiyil is a historic mansion in Fes el-Bali, the old medina of Fes, Morocco. It is located in the Zqaq el-Bghal neighbourhood, a short distance south from Tala'a Seghira street.\n\n",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T05:37:56Z",
+        "lastrevid": 1344720103,
+        "length": 7463,
+        "fullurl": "https://en.wikipedia.org/wiki/Dar_Adiyel",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Dar_Adiyel&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Dar_Adiyel"
+      },
+      "56383806": {
+        "pageid": 56383806,
+        "ns": 0,
+        "title": "Dar Batha",
+        "coordinates": [
+          {
+            "lat": 34.0605,
+            "lon": -4.9828,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Dar_Batha_DSCF2861.jpg/960px-Dar_Batha_DSCF2861.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 720
+        },
+        "pageimage": "Dar_Batha_DSCF2861.jpg",
+        "extract": "Dar Batḥa (Arabic: دار البطحاء, pronounced Bat-ḥaa), or Qasr al-Batḥa (Arabic: قصر البطحاء), is a former royal palace and present-day museum in Fez, Morocco. The palace was commissioned by the Alawi sultan Hassan I in the late 19th century and finished under his successor Abdelaziz. It was converted into a museum of historical arts and crafts in 1915 with a collection that now comprises over 6,500 objects. Since a renovation completed in 2025, it is officially known as the Al Batha Museum of Islamic Arts. \nThe palace is located near Bab Bou Jeloud at the western edge of Fes el-Bali, the old medina quarter of the city, and close to Fes el-Jdid, the new medina quarter. It is adjacent to the Dar el-Beida palace located to its southeast, which was originally part of the same complex.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T05:37:55Z",
+        "lastrevid": 1364642426,
+        "length": 12176,
+        "fullurl": "https://en.wikipedia.org/wiki/Dar_Batha",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Dar_Batha&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Dar_Batha"
+      },
+      "67005332": {
+        "pageid": 67005332,
+        "ns": 0,
+        "title": "Dar Glaoui",
+        "coordinates": [
+          {
+            "lat": 34.05919444,
+            "lon": -4.97713889,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Dar_Glaoui_Fes_DSCF4279.jpg/960px-Dar_Glaoui_Fes_DSCF4279.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 720
+        },
+        "pageimage": "Dar_Glaoui_Fes_DSCF4279.jpg",
+        "extract": "Dar Glaoui or Glaoui Palace (Arabic: دار لكلاوي; sometimes called by its French name, Palais Glaoui) is a late 19th-century and early 20th-century palace in Fez, Morocco. It was owned by the Glaoui family, whose most famous members were the Grand Vizier Madani and his brother Thami, pasha of Marrakech. The palace is located in the southwestern district of Fes el-Bali, in an area containing other historic mansions.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T21:01:53Z",
+        "lastrevid": 1375920474,
+        "length": 10258,
+        "fullurl": "https://en.wikipedia.org/wiki/Dar_Glaoui",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Dar_Glaoui&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Dar_Glaoui"
+      },
+      "20214678": {
+        "pageid": 20214678,
+        "ns": 0,
+        "title": "Dar al-Magana",
+        "coordinates": [
+          {
+            "lat": 34.0622,
+            "lon": -4.9824,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Dar_al-Magana.jpg/960px-Dar_al-Magana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 581
+        },
+        "pageimage": "Dar_al-Magana.jpg",
+        "extract": "Dar al-Magana (Arabic: دار المكانة, lit. 'House of the Clock') is a 14th-century building in Fes, Morocco, built by the Marinid Sultan Abu Inan Faris which houses a weight-powered water clock. It is located opposite the Bou Inania Madrasa on Tala'a Kebira street and was created to serve that madrasa and its mosque, which was also built by Abu Inan around the same time.\nThe building is also sometimes referred to as the \"House of Maimonides\" due to a popular legend which claims that the house was once the residence of the famous Jewish philosopher Maimonides.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-22T23:52:26Z",
+        "lastrevid": 1378525609,
+        "length": 8847,
+        "fullurl": "https://en.wikipedia.org/wiki/Dar_al-Magana",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Dar_al-Magana&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Dar_al-Magana"
+      },
+      "11415091": {
+        "pageid": 11415091,
+        "ns": 0,
+        "title": "Ibn Danan Synagogue",
+        "coordinates": [
+          {
+            "lat": 34.0523,
+            "lon": -4.9922,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ibn_Danan_Synagogue_DSCF5080.jpg/960px-Ibn_Danan_Synagogue_DSCF5080.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 720
+        },
+        "pageimage": "Ibn_Danan_Synagogue_DSCF5080.jpg",
+        "extract": "The Ibn Danan Synagogue (Arabic: بيعة ابن دنان; Hebrew: בית הכנסת אבן דנאן) is a synagogue located in the Mellah (Jewish quarter) of Fez, Morocco. The first synagogue on the site was built in the 17th century but the building has been destroyed, partially or completely, and restored on several occasions. Most recently, the synagogue was reopened in 1999 after another restoration.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T21:00:41Z",
+        "lastrevid": 1382335312,
+        "length": 13970,
+        "fullurl": "https://en.wikipedia.org/wiki/Ibn_Danan_Synagogue",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Ibn_Danan_Synagogue&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Ibn_Danan_Synagogue"
+      },
+      "63413014": {
+        "pageid": 63413014,
+        "ns": 0,
+        "title": "Jnan Sbil Gardens",
+        "coordinates": [
+          {
+            "lat": 34.059,
+            "lon": -4.98797222,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Jnan_sbil_2.jpg/960px-Jnan_sbil_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 692
+        },
+        "pageimage": "Jnan_sbil_2.jpg",
+        "extract": "The Jnan Sbil Gardens (Arabic: جنان السبيل; also spelled Jnane Sbile from the French transliteration), also known as the Bou Jeloud Gardens, is public garden in Fez, Morocco, located between Fes el-Jdid and Fes el-Bali, the two sections of the old medina.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T20:03:47Z",
+        "lastrevid": 1336238574,
+        "length": 4769,
+        "fullurl": "https://en.wikipedia.org/wiki/Jnan_Sbil_Gardens",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Jnan_Sbil_Gardens&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Jnan_Sbil_Gardens"
+      },
+      "31575662": {
+        "pageid": 31575662,
+        "ns": 0,
+        "title": "Marinid Tombs",
+        "coordinates": [
+          {
+            "lat": 34.06976667,
+            "lon": -4.97924167,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Marinid_Tombs_in_April_2016_1.jpg/960px-Marinid_Tombs_in_April_2016_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 720
+        },
+        "pageimage": "Marinid_Tombs_in_April_2016_1.jpg",
+        "extract": "The Marinid Tombs or Merenid Tombs are a set of ruined monumental tombs on a hill above and north of Fes al-Bali, the old city of Fez, Morocco. They were originally a royal necropolis for the Marinid dynasty which ruled over Morocco in the 13th to 15th centuries. Today, they are a popular lookout point over the historic city.\n\n",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T19:46:34Z",
+        "lastrevid": 1324321114,
+        "length": 12287,
+        "fullurl": "https://en.wikipedia.org/wiki/Marinid_Tombs",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Marinid_Tombs&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Marinid_Tombs"
+      },
+      "56382683": {
+        "pageid": 56382683,
+        "ns": 0,
+        "title": "Mesbahiyya Madrasa",
+        "coordinates": [
+          {
+            "lat": 34.06519444,
+            "lon": -4.97319444,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Les_monuments_mauresques_du_Maroc_1921_%28147187424%29_%28cropped_and_slight_size_reduction%29.jpg/960px-Les_monuments_mauresques_du_Maroc_1921_%28147187424%29_%28cropped_and_slight_size_reduction%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 1369
+        },
+        "pageimage": "Les_monuments_mauresques_du_Maroc_1921_(147187424)_(cropped_and_slight_size_reduction).jpg",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T20:00:05Z",
+        "lastrevid": 1344023966,
+        "length": 5204,
+        "fullurl": "https://en.wikipedia.org/wiki/Mesbahiyya_Madrasa",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Mesbahiyya_Madrasa&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Mesbahiyya_Madrasa"
+      },
+      "64185478": {
+        "pageid": 64185478,
+        "ns": 0,
+        "title": "Mnebhi Palace",
+        "coordinates": [
+          {
+            "lat": 34.06297222,
+            "lon": -4.979,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Palais_mnebhi_IMG_2609.jpg/960px-Palais_mnebhi_IMG_2609.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 720
+        },
+        "pageimage": "Palais_mnebhi_IMG_2609.jpg",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-18T16:04:19Z",
+        "lastrevid": 1252374979,
+        "length": 3917,
+        "fullurl": "https://en.wikipedia.org/wiki/Mnebhi_Palace",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Mnebhi_Palace&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Mnebhi_Palace"
+      },
+      "56382465": {
+        "pageid": 56382465,
+        "ns": 0,
+        "title": "Mosque of the Andalusians",
+        "coordinates": [
+          {
+            "lat": 34.06319444,
+            "lon": -4.96822222,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Andalous_mosque_portal.jpg/960px-Andalous_mosque_portal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 1280
+        },
+        "pageimage": "Andalous_mosque_portal.jpg",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-26T15:19:58Z",
+        "lastrevid": 1366882777,
+        "length": 19677,
+        "fullurl": "https://en.wikipedia.org/wiki/Mosque_of_the_Andalusians",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Mosque_of_the_Andalusians&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Mosque_of_the_Andalusians"
+      },
+      "65298855": {
+        "pageid": 65298855,
+        "ns": 0,
+        "title": "Place Seffarine",
+        "coordinates": [
+          {
+            "lat": 34.06419444,
+            "lon": -4.97280556,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Place_as-Seffarine_%284781584835%29.jpg/960px-Place_as-Seffarine_%284781584835%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 1440
+        },
+        "pageimage": "Place_as-Seffarine_(4781584835).jpg",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T20:04:38Z",
+        "lastrevid": 1252410619,
+        "length": 7374,
+        "fullurl": "https://en.wikipedia.org/wiki/Place_Seffarine",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Place_Seffarine&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Place_Seffarine"
+      },
+      "56447679": {
+        "pageid": 56447679,
+        "ns": 0,
+        "title": "R'cif Mosque",
+        "coordinates": [
+          {
+            "lat": 34.06254167,
+            "lon": -4.97330556,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/R%27cif_Mosque_and_Place_R%27cif.jpg/960px-R%27cif_Mosque_and_Place_R%27cif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 720
+        },
+        "pageimage": "R'cif_Mosque_and_Place_R'cif.jpg",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-26T15:19:58Z",
+        "lastrevid": 1376030572,
+        "length": 8422,
+        "fullurl": "https://en.wikipedia.org/wiki/R%27cif_Mosque",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=R%27cif_Mosque&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/R%27cif_Mosque"
+      },
+      "56385217": {
+        "pageid": 56385217,
+        "ns": 0,
+        "title": "Saffarin Madrasa",
+        "coordinates": [
+          {
+            "lat": 34.06415278,
+            "lon": -4.97257222,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Saffarin_Madrasa_rooftop_view_DSCF2910.jpg/960px-Saffarin_Madrasa_rooftop_view_DSCF2910.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 676
+        },
+        "pageimage": "Saffarin_Madrasa_rooftop_view_DSCF2910.jpg",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-26T15:19:58Z",
+        "lastrevid": 1385637100,
+        "length": 16174,
+        "fullurl": "https://en.wikipedia.org/wiki/Saffarin_Madrasa",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Saffarin_Madrasa&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Saffarin_Madrasa"
+      },
+      "56385285": {
+        "pageid": 56385285,
+        "ns": 0,
+        "title": "Sahrij Madrasa",
+        "coordinates": [
+          {
+            "lat": 34.06288889,
+            "lon": -4.96869444,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Sahrij_Medersa%2C_Fes%2C_Morocco-1.jpg/960px-Sahrij_Medersa%2C_Fes%2C_Morocco-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 1280
+        },
+        "pageimage": "Sahrij_Medersa,_Fes,_Morocco-1.jpg",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T05:37:55Z",
+        "lastrevid": 1380591079,
+        "length": 13110,
+        "fullurl": "https://en.wikipedia.org/wiki/Sahrij_Madrasa",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Sahrij_Madrasa&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Sahrij_Madrasa"
+      },
+      "66652317": {
+        "pageid": 66652317,
+        "ns": 0,
+        "title": "Sidi Moussa Tannery",
+        "coordinates": [
+          {
+            "lat": 34.06425,
+            "lon": -4.97602778,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Fez_%2850565990206%29.jpg/960px-Fez_%2850565990206%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 695
+        },
+        "pageimage": "Fez_(50565990206).jpg",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T20:05:22Z",
+        "lastrevid": 1268243556,
+        "length": 4047,
+        "fullurl": "https://en.wikipedia.org/wiki/Sidi_Moussa_Tannery",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Sidi_Moussa_Tannery&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Sidi_Moussa_Tannery"
+      },
+      "1461001": {
+        "pageid": 1461001,
+        "ns": 0,
+        "title": "University of al-Qarawiyyin",
+        "coordinates": [
+          {
+            "lat": 34.06444444,
+            "lon": -4.97333333,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/University_of_Al_Qaraouiyine.jpg/960px-University_of_Al_Qaraouiyine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 1016
+        },
+        "pageimage": "University_of_Al_Qaraouiyine.jpg",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T01:35:14Z",
+        "lastrevid": 1385636910,
+        "length": 113117,
+        "fullurl": "https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=University_of_al-Qarawiyyin&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin"
+      },
+      "17656548": {
+        "pageid": 17656548,
+        "ns": 0,
+        "title": "Zawiya of Moulay Idris II",
+        "coordinates": [
+          {
+            "lat": 34.06484722,
+            "lon": -4.97472222,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Zawiya_of_Moulay_Idriss_II.jpg/960px-Zawiya_of_Moulay_Idriss_II.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 856
+        },
+        "pageimage": "Zawiya_of_Moulay_Idriss_II.jpg",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T01:41:22Z",
+        "lastrevid": 1366923622,
+        "length": 34689,
+        "fullurl": "https://en.wikipedia.org/wiki/Zawiya_of_Moulay_Idris_II",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Zawiya_of_Moulay_Idris_II&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Zawiya_of_Moulay_Idris_II"
+      },
+      "56385688": {
+        "pageid": 56385688,
+        "ns": 0,
+        "title": "Zawiya of Sidi Ahmed al-Tijani",
+        "coordinates": [
+          {
+            "lat": 34.06638889,
+            "lon": -4.97333333,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/A_mosque_minaret_%285364435087%29.jpg/960px-A_mosque_minaret_%285364435087%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 1445
+        },
+        "pageimage": "A_mosque_minaret_(5364435087).jpg",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T00:02:11Z",
+        "lastrevid": 1371559308,
+        "length": 9791,
+        "fullurl": "https://en.wikipedia.org/wiki/Zawiya_of_Sidi_Ahmed_al-Tijani",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Zawiya_of_Sidi_Ahmed_al-Tijani&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Zawiya_of_Sidi_Ahmed_al-Tijani"
+      },
+      "56383328": {
+        "pageid": 56383328,
+        "ns": 0,
+        "title": "Funduq al-Najjarin",
+        "coordinates": [
+          {
+            "lat": 34.06476,
+            "lon": -4.97595,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fes_-_Fondouk_el-Nejjarine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "width": 500,
+          "height": 752
+        },
+        "pageimage": "Fes_-_Fondouk_el-Nejjarine.jpg",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T05:37:55Z",
+        "lastrevid": 1344723081,
+        "length": 11778,
+        "fullurl": "https://en.wikipedia.org/wiki/Funduq_al-Najjarin",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Funduq_al-Najjarin&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Funduq_al-Najjarin"
+      },
+      "56392337": {
+        "pageid": 56392337,
+        "ns": 0,
+        "title": "Royal Palace of Fez",
+        "coordinates": [
+          {
+            "lat": 34.055,
+            "lon": -4.99333333,
+            "primary": "",
+            "globe": "earth"
+          }
+        ],
+        "thumbnail": {
+          "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kings_palace_in_Fes_%285364773212%29.jpg/960px-Kings_palace_in_Fes_%285364773212%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "width": 960,
+          "height": 638
+        },
+        "pageimage": "Kings_palace_in_Fes_(5364773212).jpg",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T16:29:09Z",
+        "lastrevid": 1367880929,
+        "length": 31246,
+        "fullurl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Fez",
+        "editurl": "https://en.wikipedia.org/w/index.php?title=Royal_Palace_of_Fez&action=edit",
+        "canonicalurl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Fez"
+      }
+    }
+  },
+  "limits": {
+    "coordinates": 500
+  }
+}

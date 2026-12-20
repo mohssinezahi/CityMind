@@ -1,0 +1,244 @@
+{
+  "entities": {
+    "Q96375951": {
+      "type": "item",
+      "id": "Q96375951",
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "dd1da0b384ebcfa8e952f15a90f4f57b63428b79",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 2434238,
+                  "id": "Q2434238"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q96375951$78B59A58-D4FD-45D4-B247-4525FAC8575D",
+            "rank": "normal"
+          },
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "26649b92d6c661851f2cb4def40d14ea9177ce68",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 41176,
+                  "id": "Q41176"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q96375951$b1646026-4ad1-184f-0a95-b8cdd88f1342",
+            "rank": "normal"
+          }
+        ],
+        "P5694": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P5694",
+              "hash": "750d4839196b23522438d7a02e65bbe0630c9ca2",
+              "datavalue": {
+                "value": "pc_architecture/sanae:320007",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            },
+            "type": "statement",
+            "id": "Q96375951$DEFABBDF-ED43-40F0-A1D0-556E11A9FE59",
+            "rank": "normal",
+            "references": [
+              {
+                "hash": "e1bbb56fef549872538efcd2e3deefe25a0bd492",
+                "snaks": {
+                  "P854": [
+                    {
+                      "snaktype": "value",
+                      "property": "P854",
+                      "hash": "9898081935f1ca1509892526037a9d1a5fa171d8",
+                      "datavalue": {
+                        "value": "http://idpc.ma/view/pc_architecture/sanae:320007",
+                        "type": "string"
+                      },
+                      "datatype": "url"
+                    }
+                  ]
+                },
+                "snaks-order": [
+                  "P854"
+                ]
+              }
+            ]
+          }
+        ],
+        "P131": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P131",
+              "hash": "98e420558e217c447b70fa1ba505ca7a5b17fe29",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 80985,
+                  "id": "Q80985"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q96375951$50c7dc02-4e1d-f511-48a8-0510f4d80971",
+            "rank": "normal"
+          }
+        ],
+        "P17": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P17",
+              "hash": "882c688f4851777a2a3ec6d7ab769323b175f3c7",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 1028,
+                  "id": "Q1028"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q96375951$f25369b3-4d9d-1e8d-242b-1ecd6fc63856",
+            "rank": "normal"
+          }
+        ],
+        "P625": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P625",
+              "hash": "4ccd85ed6e26160e73e592bb38d6a30ae73e009a",
+              "datavalue": {
+                "value": {
+                  "latitude": 34.062562,
+                  "longitude": -4.976045,
+                  "altitude": null,
+                  "precision": 1e-06,
+                  "globe": "http://www.wikidata.org/entity/Q2"
+                },
+                "type": "globecoordinate"
+              },
+              "datatype": "globe-coordinate"
+            },
+            "type": "statement",
+            "id": "Q96375951$23cc78a2-4b3a-7c2c-0141-a1101b431d73",
+            "rank": "normal"
+          }
+        ],
+        "P1435": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P1435",
+              "hash": "031af0d8ea9ce877a6f14dc48d8002cb515b06d9",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 57338034,
+                  "id": "Q57338034"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q96375951$a59812c2-4bc3-cab4-0874-372670d937db",
+            "rank": "normal"
+          }
+        ],
+        "P373": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P373",
+              "hash": "5f17930193e25c30710cd7e83fba724c40c53302",
+              "datavalue": {
+                "value": "Dar Adiyel",
+                "type": "string"
+              },
+              "datatype": "string"
+            },
+            "type": "statement",
+            "id": "Q96375951$0a0e6395-42da-2b51-a022-03fcfbbfb695",
+            "rank": "normal"
+          }
+        ],
+        "P856": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P856",
+              "hash": "46c9d6e025e150ef2e0cddb48764f226da90d2e7",
+              "datavalue": {
+                "value": "http://www.fesfestival.com/",
+                "type": "string"
+              },
+              "datatype": "url"
+            },
+            "type": "statement",
+            "id": "Q96375951$6dbb8972-40b4-d3ed-7fb9-da091884d93a",
+            "rank": "normal"
+          }
+        ],
+        "P18": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P18",
+              "hash": "bd8db7c71395b7d37e554a54f4ea9b61b00215db",
+              "datavalue": {
+                "value": "MoroccoFesMedrassa BenYoussef.jpg",
+                "type": "string"
+              },
+              "datatype": "commonsMedia"
+            },
+            "type": "statement",
+            "id": "Q96375951$6d6484ce-4b10-6e00-3de9-9bfe99814d65",
+            "rank": "normal"
+          }
+        ],
+        "P2671": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P2671",
+              "hash": "2350794bd442d660bd9f71b22e17d87874d406f2",
+              "datavalue": {
+                "value": "/g/11jn3rk_lg",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            },
+            "type": "statement",
+            "id": "Q96375951$49E453F6-3CCE-4669-819B-8F9366A3F81F",
+            "rank": "normal"
+          }
+        ]
+      }
+    }
+  },
+  "success": 1
+}
